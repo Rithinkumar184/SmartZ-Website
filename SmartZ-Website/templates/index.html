@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SmartZ - Deliver Anything, Anytime</title>
+    <meta name="description" content="SmartZ is a modern delivery platform for groceries, food, vegetables, snacks, electronics, medicines, and more. Join as a delivery partner, vendor, or customer." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" href="{{ url_for('static', filename='favicon.ico') }}" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <header class="site-header" id="top">
+        <div class="container header-inner">
+            <a class="brand" href="#top">
+                <span class="brand-icon" aria-hidden="true">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <path d="M6 18a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z" fill="currentColor"/>
+                        <path d="M18 18a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z" fill="currentColor"/>
+                        <path d="M5 16h7.5c.7 0 1.32-.41 1.6-1.05l1.02-2.3c.12-.26.38-.43.66-.43H18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        <path d="M9 7h3.2c.55 0 1 .45 1 1v.5c0 .55-.45 1-1 1H9V7Z" fill="currentColor"/>
+                        <path d="M15 9h2.5c.83 0 1.5.67 1.5 1.5V12h-3.8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        <path d="M7 12H5.2c-.66 0-1.2.54-1.2 1.2V16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                </span>
+                <span class="brand-text">SmartZ</span>
+            </a>
+            <nav class="nav">
+                <a href="#categories" data-i18n="nav.categories">Categories</a>
+                <a href="#how" data-i18n="nav.how">How it Works</a>
+                <a href="#join" data-i18n="nav.join">Join Us</a>
+                <a href="#features" data-i18n="nav.features">Features</a>
+                <a href="#testimonials" data-i18n="nav.testimonials">Testimonials</a>
+            </nav>
+            <div class="header-controls">
+                <button id="theme-toggle" class="btn btn-small" aria-label="Toggle theme">
+                    <span class="theme-icon" aria-hidden="true">🌙</span>
+                </button>
+                <select id="lang-select" class="lang-select" aria-label="Language">
+                    <option value="en">English</option>
+                    <option value="hi">हिन्दी</option>
+                    <option value="te">తెలుగు</option>
+                </select>
+            </div>
+            <button class="nav-toggle" aria-label="Open Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section class="section hero" id="hero">
+            <div class="container grid-2">
+                <div class="hero-copy">
+                    <h1 class="reveal-up" data-i18n="hero.title">Deliver Anything, Anytime with <span class="accent">SmartZ</span></h1>
+                    <p class="muted reveal-up delay-1" data-i18n="hero.subtitle">From groceries and food to electronics and medicines — SmartZ brings your city to your door in minutes.</p>
+                    <div class="cta-wrap reveal-up delay-2">
+                        <a href="#categories" class="btn btn-primary" data-i18n="hero.ctaExplore">Explore Categories</a>
+                        <a href="#join" class="btn btn-ghost" data-i18n="hero.ctaPartner">Become a Partner</a>
+                    </div>
+                    <ul class="hero-highlights reveal-up delay-3">
+                        <li data-i18n="hero.h1">Ultra-fast delivery</li>
+                        <li data-i18n="hero.h2">Real-time tracking</li>
+                        <li data-i18n="hero.h3">Trusted partners</li>
+                    </ul>
+                </div>
+                <div class="hero-art reveal-up">
+                    <div class="phone-mock">
+                        <div class="screen">
+                            <div class="pulse"></div>
+                            <div class="map-pin"></div>
+                            <div class="courier"></div>
+                            <div class="path"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="gradient-bg" aria-hidden="true"></div>
+        </section>
+
+        <!-- Categories -->
+        <section class="section" id="categories">
+            <div class="container">
+                <header class="section-header">
+                    <h2 class="reveal-up" data-i18n="categories.title">Everything you need, in one app</h2>
+                    <p class="muted reveal-up delay-1" data-i18n="categories.subtitle">Browse across diverse categories and get them delivered seamlessly.</p>
+                </header>
+
+                <div class="category-grid">
+                    <article class="card reveal-up">
+                        <div class="icon">🛒</div>
+                        <h3>Grocery</h3>
+                        <p>Daily essentials, pantry items, dairy, and more from nearby stores.</p>
+                    </article>
+                    <article class="card reveal-up delay-1">
+                        <div class="icon">🍔</div>
+                        <h3>Food</h3>
+                        <p>Hot meals from your favorite restaurants with live order tracking.</p>
+                    </article>
+                    <article class="card reveal-up delay-2">
+                        <div class="icon">🥬</div>
+                        <h3>Vegetables</h3>
+                        <p>Fresh, locally sourced produce delivered with care.</p>
+                    </article>
+                    <article class="card reveal-up">
+                        <div class="icon">🍫</div>
+                        <h3>Snacks</h3>
+                        <p>Cravings satisfied—from chips to chocolates and everything in between.</p>
+                    </article>
+                    <article class="card reveal-up delay-1">
+                        <div class="icon">🔌</div>
+                        <h3>Electronics</h3>
+                        <p>Chargers, accessories, peripherals and more when you need them.</p>
+                    </article>
+                    <article class="card reveal-up delay-2">
+                        <div class="icon">💊</div>
+                        <h3>Medicines</h3>
+                        <p>OTC and prescription deliveries from verified pharmacies.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- How it works -->
+        <section class="section alt" id="how">
+            <div class="container">
+                <header class="section-header">
+                    <h2 class="reveal-up" data-i18n="how.title">How SmartZ Works</h2>
+                    <p class="muted reveal-up delay-1" data-i18n="how.subtitle">A simple flow designed for speed and reliability.</p>
+                </header>
+                <div class="steps">
+                    <div class="step reveal-up">
+                        <span class="badge">1</span>
+                        <h3 data-i18n="how.choose">Choose</h3>
+                        <p>Select products from categories or partner stores near you.</p>
+                    </div>
+                    <div class="step reveal-up delay-1">
+                        <span class="badge">2</span>
+                        <h3 data-i18n="how.track">Track</h3>
+                        <p>Place the order and track your delivery in real time.</p>
+                    </div>
+                    <div class="step reveal-up delay-2">
+                        <span class="badge">3</span>
+                        <h3 data-i18n="how.receive">Receive</h3>
+                        <p>Get your items swiftly with a delightful doorstep experience.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Join Us -->
+        <section class="section" id="join">
+            <div class="container">
+                <header class="section-header">
+                    <h2 class="reveal-up" data-i18n="join.title">Join the SmartZ Network</h2>
+                    <p class="muted reveal-up delay-1" data-i18n="join.subtitle">Opportunities for delivery partners, vendors, and customers.If you want to join in this click the feedback button and fill the details .We will cantact you soon.</p>
+                </header>
+                
+                <div class="join-grid">
+                    <article class="join-card reveal-up">
+                        <h3 data-i18n="join.rolePartner">Delivery Partner</h3>
+                        <ul>
+                            <li>Flexible hours and instant payouts</li>
+                            <li>In-app navigation and safety support</li>
+                            <li>Peak-time bonuses</li>
+                        </ul>
+                        <a class="btn btn-primary" href="#top" data-i18n="join.apply">Apply Now</a>
+                    </article>
+                    <article class="join-card reveal-up delay-1">
+                        <h3 data-i18n="join.roleVendor">Vendor</h3>
+                        <ul>
+                            <li>Reach more customers in your area</li>
+                            <li>Simple onboarding and inventory tools</li>
+                            <li>Insights and growth analytics</li>
+                        </ul>
+                        <a class="btn btn-primary" href="#top" data-i18n="join.partner">Partner with Us</a>
+                    </article>
+                    <article class="join-card reveal-up delay-2">
+                        <h3 data-i18n="join.roleCustomer">Customer</h3>
+                        <ul>
+                            <li>Best selection across categories</li>
+                            <li>Exclusive offers and free delivery promos</li>
+                            <li>24/7 support</li>
+                        </ul>
+                        <a class="btn btn-primary" href="#top" data-i18n="join.tellNeed">Tell Us What You Need</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features -->
+        <section class="section alt" id="features">
+            <div class="container">
+                <header class="section-header">
+                    <h2 class="reveal-up" data-i18n="features.title">Why SmartZ</h2>
+                    <p class="muted reveal-up delay-1" data-i18n="features.subtitle">Designed for performance and delight.</p>
+                </header>
+                <div class="feature-grid">
+                    <div class="feature reveal-up">
+                        <div class="fi">⚡</div>
+                        <h3>Lightning Fast</h3>
+                        <p>Optimized routing and dense partner network for rapid deliveries.</p>
+                    </div>
+                    <div class="feature reveal-up delay-1">
+                        <div class="fi">🛰️</div>
+                        <h3>Live Tracking</h3>
+                        <p>Transparent ETAs, courier details, contactless options.</p>
+                    </div>
+                    <div class="feature reveal-up delay-2">
+                        <div class="fi">🔒</div>
+                        <h3>Secure</h3>
+                        <p>Verified partners, secure payments, and privacy-first design.</p>
+                    </div>
+                    <div class="feature reveal-up">
+                        <div class="fi">🌎</div>
+                        <h3>Scalable</h3>
+                        <p>Built to expand across cities and categories with ease.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+
+<!-- Centered Feedback Button -->
+<div class="feedback-button-container">
+
+
+<script>
+function toggleFeedbackForm() {
+    var form = document.getElementById("feedbackForm");
+    form.style.display = (form.style.display === "none" || form.style.display === "") ? "block" : "none";
+}
+</script>
+
+
+
+        <!-- Testimonials -->
+        <section class="section" id="testimonials">
+            <div class="container">
+                <header class="section-header">
+                    <h2 class="reveal-up" data-i18n="testimonials.title">Loved by early users</h2>
+                    <p class="muted reveal-up delay-1" data-i18n="testimonials.subtitle">What customers and partners say about SmartZ.</p>
+                </header>
+                <div class="testimonials-grid">
+                    <blockquote class="testimonial reveal-up">
+                        <p>“Got my groceries in 14 minutes. The tracking is spot on.”</p>
+                        <footer>— Priya, Customer</footer>
+                    </blockquote>
+                    <blockquote class="testimonial reveal-up delay-1">
+                        <p>“Easy to partner and orders keep flowing. Great support team.”</p>
+                        <footer>— Ahmed, Vendor</footer>
+                    </blockquote>
+                    <blockquote class="testimonial reveal-up delay-2">
+                        <p>“Flexible timings and fair payouts. Love the app UI.”</p>
+                        <footer>— Kavya, Delivery Partner</footer>
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+
+        
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <span class="brand-icon" aria-hidden="true">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <path d="M6 18a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z" fill="currentColor"/>
+                        <path d="M18 18a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z" fill="currentColor"/>
+                        <path d="M5 16h7.5c.7 0 1.32-.41 1.6-1.05l1.02-2.3c.12-.26.38-.43.66-.43H18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        <path d="M9 7h3.2c.55 0 1 .45 1 1v.5c0 .55-.45 1-1 1H9V7Z" fill="currentColor"/>
+                        <path d="M15 9h2.5c.83 0 1.5.67 1.5 1.5V12h-3.8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        <path d="M7 12H5.2c-.66 0-1.2.54-1.2 1.2V16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                </span>
+                <span class="brand-text">SmartZ</span>
+            </div>
+            <nav class="footer-nav">
+                <a href="#categories">Categories</a>
+                <a href="#how">How it Works</a>
+                <a href="#join">Join Us</a>
+                <a href="#features">Features</a>
+                <a href="#testimonials">Testimonials</a>
+                <a href="#feedback">Feedback</a>
+            </nav>
+            <p class="muted">© <span id="year"></span> SmartZ. All rights reserved.</p>
+        </div>
+    </footer>
+
+     <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
+
